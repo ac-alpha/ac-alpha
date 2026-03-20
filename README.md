@@ -21,7 +21,7 @@ I build and improve **multimodal LLMs** (audio/video/omni) — specifically usin
 
 ## 🔗 Find me
 
-[![Website](https://img.shields.io/badge/Website-ashutoshchaubey.in-blue?style=flat-square&logo=googlechrome&logoColor=white)](https://ashutoshchaubey.in)
+[![Website](https://img.shields.io/badge/Website-ashutoshchaubey.com-blue?style=flat-square&logo=googlechrome&logoColor=white)](https://ashutoshchaubey.com)
 [![Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-green?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=8g_xYb0AAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ashutosh--chaubey-0A66C2?style=flat-square&logo=inspire&logoColor=white)](https://www.linkedin.com/in/ashutosh-chaubey/)
 [![Email](https://img.shields.io/badge/Email-achaubey%40usc.edu-red?style=flat-square&logo=gmail&logoColor=white)](mailto:achaubey@usc.edu)
